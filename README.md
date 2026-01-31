@@ -1,16 +1,50 @@
-## Hi there 👋
+# Headless CMS Architect & Full-Stack Developer
 
-<!--
-**victordaj/victordaj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Years building across the full stack — backend, frontend, mobile apps, integrations. The whole spectrum.
+
+Now specializing in headless CMS architecture. Sanity, Payload, Contentful — and all the integrations that make them actually useful.
+
+I don't do generic. I find the right solution for what you need.
+
+---
+
+## Stack
+```
+CMS
+Sanity        🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧
+Payload       🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧
+Contentful    🟧🟧🟧🟧🟧🟧🟧🟧⬜⬜
+
+FRONTEND  
+Next.js       🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧
+React         🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧
+Vue           🟧🟧🟧🟧🟧🟧🟧🟧⬜⬜
+TypeScript    🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧
+
+BACKEND & DATA
+MongoDB Atlas 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨
+PostgreSQL    🟨🟨🟨🟨🟨🟨🟨🟨⬜⬜
+Node.js       🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨
+
+INFRASTRUCTURE
+Vercel        🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧
+Stripe        🟧🟧🟧🟧🟧🟧🟧🟧⬜⬜
+```
+
+---
+
+## Current Focus
+
+🔸 Headless CMS architecture & migrations  
+🔸 Content-driven web applications  
+🔸 E-commerce integrations with Stripe
+
+---
+
+## Let's Talk
+
+[victor-daj.com](https://www.victor-daj.com) · [LinkedIn](https://linkedin.com/in/victor-daj)
